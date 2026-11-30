@@ -9900,6 +9900,7 @@ nerdpol.ovh
 page
 aem.page
 hlx.page
+deed.page
 blacktops.page
 prod.page
 bonto.page
@@ -10192,6 +10193,7 @@ soy
 spa
 space
 manus.space
+deepdynamic.space
 deployagent.space
 myfast.space
 vibehost.space
