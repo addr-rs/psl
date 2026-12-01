@@ -2059,6 +2059,8 @@ qualifioapp.com
 ladesk.com
 *.qualyhqpartner.com
 *.qualyhqportal.com
+apps.aos.quanticxusercontent.com
+apps.aos.qa.quanticxusercontent.com
 qbuser.com
 *.quipelements.com
 rackmaze.com
@@ -2133,6 +2135,8 @@ wordsmithmcpcontent.com
 staging.wordsmithmcpcontent.com
 wpenginepowered.com
 js.wpenginepowered.com
+myxclade.com
+api.myxclade.com
 xtooldevice.com
 yolasite.com
 coop
@@ -2204,6 +2208,7 @@ co.cz
 custom.metacentrum.cz
 flt.cloud.muni.cz
 usr.cloud.muni.cz
+pdaspace.cz
 de
 bplaced.de
 square7.de
@@ -7682,6 +7687,7 @@ me.so
 net.so
 org.so
 surveys.so
+zite.so
 sr
 ss
 biz.ss
@@ -8671,12 +8677,14 @@ anz
 aol
 apartments
 app
+abasthan.app
 agilevibes.app
 aiven.app
 aiwebinfra.app
 claude.app
 *.beget.app
 blacktops.app
+brainerce.app
 brave.app
 *.s.brave.app
 clerk.app
@@ -8721,6 +8729,7 @@ botdash.app
 lambforge.app
 shiptoday.app
 loginline.app
+*.loop32.app
 lovable.app
 auth.lovable.app
 luyani.app
@@ -9373,6 +9382,7 @@ reliantpreview.dev
 *.wf.crm.dev
 erp.dev
 web.erp.dev
+threadedstack.dev
 t3.storage.dev
 t3.storageapi.dev
 uncld.dev
@@ -9907,6 +9917,7 @@ bonto.page
 codeberg.page
 deuxfleurs.page
 mybox.page
+flypod.page
 ginta.page
 heyflow.page
 linkyhost.page
@@ -10033,6 +10044,7 @@ ruhr
 run
 *.appwrite.run
 canva.run
+ferrite.run
 cloud.run
 development.run
 ravendb.run
@@ -10124,6 +10136,7 @@ sina
 singles
 site
 agental.site
+artifen.site
 square.site
 my.canva.site
 ceero.site
