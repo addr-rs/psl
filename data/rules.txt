@@ -9325,6 +9325,7 @@ workers.dev
 codepen.dev
 deno.dev
 deno-staging.dev
+draftbit.dev
 lp.dev
 api.lp.dev
 objects.lp.dev
@@ -9917,6 +9918,7 @@ bonto.page
 codeberg.page
 deuxfleurs.page
 mybox.page
+draftbit.page
 flypod.page
 ginta.page
 heyflow.page
