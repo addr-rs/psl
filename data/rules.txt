@@ -732,6 +732,7 @@ myphotos.cc
 scrapping.cc
 twmail.cc
 pvf.cc
+hidns.cc
 csx.cc
 fantasyleague.cc
 ec.cc
@@ -2116,6 +2117,7 @@ townnews-staging.com
 pro.typeform.com
 hk.com
 it.com
+visordeploy.com
 deus-canvas.com
 vivenushop.com
 *.vultrobjects.com
@@ -5446,6 +5448,7 @@ eliv-cdn.kr
 eliv-dns.kr
 mmv.kr
 vki.kr
+zzo.kr
 kw
 com.kw
 edu.kw
@@ -7152,6 +7155,7 @@ gov.pk
 net.pk
 org.pk
 web.pk
+1sol.pk
 pl
 com.pl
 net.pl
@@ -8765,7 +8769,7 @@ streamlit.app
 softr.app
 spawnbase.app
 staticrun.app
-strw.app
+*.strw.app
 telebit.app
 typedream.app
 vercel.app
@@ -9618,6 +9622,7 @@ wpmudev.host
 iserv.host
 jele.host
 bolt.host
+lifedb.host
 voati.host
 wp2.host
 half.host
@@ -9860,6 +9865,7 @@ nico
 nike
 nikon
 ninja
+dyn.ninja
 nissan
 nissay
 nokia
@@ -10068,6 +10074,7 @@ web.val.run
 vercel.run
 sm.run
 wix.run
+*.xver.run
 rwe
 ryukyu
 saarland
@@ -10138,6 +10145,7 @@ sina
 singles
 site
 agental.site
+applippli.site
 artifen.site
 square.site
 my.canva.site
@@ -10150,6 +10158,7 @@ cyon.site
 piebox.site
 caffeine.site
 docsflowy.site
+elf.site
 fastvps.site
 figma.site
 figma-gov.site
