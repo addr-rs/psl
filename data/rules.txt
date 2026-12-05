@@ -1876,7 +1876,6 @@ withyoutube.com
 grayjayleagues.com
 hatenablog.com
 hatenadiary.com
-hercules-app.com
 hercules-dev.com
 herokuapp.com
 *.compute.herokuapp.com
@@ -5578,7 +5577,6 @@ edgestack.me
 opencloud.me
 mybox.me
 filegear.me
-xwx.me
 seprox.hooc.me
 filegear-sg.me
 lohmus.me
@@ -5600,6 +5598,7 @@ dscloud.me
 i234.me
 myds.me
 synology.me
+xwx.me
 site.transip.me
 nohost.me
 mg
@@ -8766,6 +8765,7 @@ sliplane.app
 *.snowflake.app
 *.privatelink.snowflake.app
 streamlit.app
+mysoftr.app
 softr.app
 spawnbase.app
 staticrun.app
@@ -9145,6 +9145,7 @@ emergent.cloud
 eu.encoway.cloud
 *.statics.cloud
 *.host.cloud
+*.hercules.cloud
 ravendb.cloud
 hstgr.cloud
 hostney.cloud
