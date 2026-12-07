@@ -746,7 +746,9 @@ sryze.cc
 loc.cc
 cd
 gov.cd
+bot.cd
 cc.cd
+l.cd
 cf
 cg
 ch
@@ -1669,6 +1671,7 @@ deployagent.com
 *.digitaloceanspaces.com
 discordsays.com
 discordsez.com
+bbroot.com
 drayddns.com
 dreamhosters.com
 durumis.com
