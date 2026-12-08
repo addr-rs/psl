@@ -9,6 +9,7 @@ drr.ac
 sch.ac
 feedback.ac
 forms.ac
+zz.ac
 ad
 ae
 ac.ae
@@ -7498,6 +7499,7 @@ asso.re
 com.re
 netlib.re
 can.re
+var.re
 ro
 arts.ro
 com.ro
@@ -8080,6 +8082,7 @@ nimsite.uk
 no-ip.co.uk
 *.oraclegovcloudapps.uk
 myspreadshop.co.uk
+wwxx.uk
 affinitylottery.org.uk
 raffleentry.org.uk
 weeklylottery.org.uk
@@ -8509,6 +8512,7 @@ cloud66.ws
 dyndns.ws
 mypets.ws
 yt
+int.yt
 org.yt
 امارات
 հայ
@@ -8692,6 +8696,8 @@ aol
 apartments
 app
 abasthan.app
+getadri.app
+agent37.app
 agilevibes.app
 aiven.app
 aiwebinfra.app
@@ -8709,6 +8715,7 @@ wnext.app
 codepen.app
 csb.app
 preview.csb.app
+codigate.app
 convex.app
 corespeed.app
 crbts.app
@@ -9333,6 +9340,7 @@ bss.design
 dev
 abyme.dev
 myaddr.dev
+onamp.dev
 panel.dev
 bearblog.dev
 brave.dev
@@ -9404,6 +9412,7 @@ reliantpreview.dev
 *.wd.crm.dev
 *.we.crm.dev
 *.wf.crm.dev
+shipo.dev
 erp.dev
 web.erp.dev
 threadedstack.dev
