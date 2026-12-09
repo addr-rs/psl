@@ -2859,6 +2859,7 @@ cdn.bubble.io
 bubbleapps.io
 cleverapps.io
 cloudbeesusercontent.io
+ctfd.io
 dyndns.dappnode.io
 darklang.io
 definima.io
@@ -9088,6 +9089,7 @@ broker
 brother
 brussels
 build
+frmr.build
 shiptoday.build
 v0.build
 windsurf.build
@@ -9370,6 +9372,7 @@ botdash.dev
 *.inbrowser.dev
 is-a-good.dev
 iserv.dev
+lancert.dev
 runcontainers.dev
 *.user.localcert.dev
 loginline.dev
@@ -9771,6 +9774,7 @@ canva.link
 cyon.link
 joinmc.link
 faable.link
+frmr.link
 *.dweb.link
 *.inbrowser.link
 keenetic.link
@@ -10084,12 +10088,15 @@ run
 *.appwrite.run
 canva.run
 ferrite.run
+frmr.run
 cloud.run
 development.run
 ravendb.run
 liara.run
 iran.liara.run
 lovable.run
+apps.mistral.run
+cloud.mistral.run
 needle.run
 *.build.run
 *.code.run
