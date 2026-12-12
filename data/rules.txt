@@ -1626,6 +1626,7 @@ myasustor.com
 *.shared.atlassian-3p-us-gov-mod.com
 *.atlassian-isolated-3p.com
 *.shared.atlassian-isolated-3p.com
+frame.awenusercontent.com
 balena-devices.com
 bigscoots-staging.com
 boutir.com
@@ -5612,6 +5613,7 @@ myds.me
 synology.me
 xwx.me
 site.transip.me
+usercontent.me
 nohost.me
 mg
 co.mg
@@ -8737,6 +8739,7 @@ foundable.app
 e2b.app
 framer.app
 frmr.app
+thefusebase.app
 gadget.app
 fastedge.app
 github.app
@@ -9163,6 +9166,8 @@ cloud
 antagonist.cloud
 *.begetcdn.cloud
 convex.cloud
+ap-southeast-2.convex.cloud
+ca-central-1.convex.cloud
 eu-west-1.convex.cloud
 us-east-1.convex.cloud
 dnshome.cloud
@@ -9373,6 +9378,11 @@ botdash.dev
 is-a-good.dev
 iserv.dev
 lancert.dev
+smithbox.dev
+apac.smithbox.dev
+aws.smithbox.dev
+azure.smithbox.dev
+eu.smithbox.dev
 runcontainers.dev
 *.user.localcert.dev
 loginline.dev
@@ -9962,6 +9972,7 @@ ginta.page
 heyflow.page
 linkyhost.page
 mymagic.page
+mydoo.page
 nanou.page
 prvcy.page
 omgs.page
@@ -9970,6 +9981,7 @@ rocky.page
 solidres.page
 statichost.page
 suddn.page
+unrent.page
 vibekit.page
 pdns.page
 plesk.page
@@ -10087,6 +10099,7 @@ ruhr
 run
 *.appwrite.run
 canva.run
+hosting.agentlab.run
 ferrite.run
 frmr.run
 cloud.run
@@ -10190,6 +10203,8 @@ my.canva.site
 ceero.site
 *.cloudera.site
 convex.site
+ap-southeast-2.convex.site
+ca-central-1.convex.site
 eu-west-1.convex.site
 us-east-1.convex.site
 cyon.site
