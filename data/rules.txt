@@ -750,6 +750,7 @@ gov.cd
 bot.cd
 cc.cd
 l.cd
+ee.cd
 cf
 cg
 ch
@@ -2876,6 +2877,8 @@ github.io
 gitlab.io
 lolipop.io
 hasura-app.io
+is.here.io
+here-apps.io
 hostyhosting.io
 hypernode.io
 *.moonscale.io
@@ -7672,6 +7675,7 @@ lovable.sh
 ent.platform.sh
 eu.platform.sh
 us.platform.sh
+*.sbox.sh
 surge.sh
 teleport.sh
 now.sh
@@ -8769,6 +8773,7 @@ modelence.app
 cloud.modelence.app
 sandbox.modelence.app
 mythex.app
+neolo.app
 netlify.app
 ngrok.app
 ngrok-free.app
@@ -8797,6 +8802,9 @@ staticrun.app
 telebit.app
 typedream.app
 vercel.app
+vesence.app
+eu.vesence.app
+us.vesence.app
 wal.app
 wasmer.app
 editor-canvas.weweb.app
@@ -9426,6 +9434,7 @@ reliantpreview.dev
 *.we.crm.dev
 *.wf.crm.dev
 shipo.dev
+on.spaceapp.dev
 erp.dev
 web.erp.dev
 threadedstack.dev
@@ -9437,6 +9446,7 @@ vivenushop.dev
 *.webhare.dev
 hrsn.dev
 is-a.dev
+wolkie.dev
 dhl
 diamonds
 diet
@@ -9695,6 +9705,7 @@ inc
 industries
 infiniti
 ing
+lumi.ing
 ink
 institute
 insurance
