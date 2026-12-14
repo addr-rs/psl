@@ -10372,7 +10372,6 @@ tools
 dyn.addr.tools
 myaddr.tools
 top
-ntdll.top
 *.wadl.top
 toray
 toshiba

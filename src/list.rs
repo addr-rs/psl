@@ -96779,28 +96779,21 @@ where
     }
 }
 #[inline]
-fn lookup_1152_0(acc: usize) -> Info {
-    Info {
-        len: acc + 1 + 5usize,
-        typ: Some(Type::Private),
-    }
-}
-#[inline]
-fn lookup_1152_1_0(wild: &[u8], acc: usize) -> Info {
+fn lookup_1152_0_0(wild: &[u8], acc: usize) -> Info {
     Info {
         len: acc + 1 + wild.len(),
         typ: Some(Type::Private),
     }
 }
 #[inline]
-fn lookup_1152_1<'a, T>(info: Info, mut labels: T, mut acc: usize) -> Info
+fn lookup_1152_0<'a, T>(info: Info, mut labels: T, mut acc: usize) -> Info
 where
     T: Iterator<Item = &'a [u8]>,
 {
     acc += 1 + 4usize;
     match labels.next() {
         Some(label) => match label {
-            wild => lookup_1152_1_0(wild, acc),
+            wild => lookup_1152_0_0(wild, acc),
         },
         None => info,
     }
@@ -96817,8 +96810,7 @@ where
     };
     match labels.next() {
         Some(label) => match label {
-            [110, 116, 100, 108, 108] => lookup_1152_0(acc),
-            [119, 97, 100, 108] => lookup_1152_1(info, labels, acc),
+            [119, 97, 100, 108] => lookup_1152_0(info, labels, acc),
             _ => info,
         },
         None => info,
