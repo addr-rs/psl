@@ -2095,11 +2095,6 @@ shipstatic.com
 myshopblocks.com
 myshopify.com
 shopitsite.com
-1kapp.com
-appchizi.com
-applinzi.com
-sinaapp.com
-vipsinaapp.com
 streamlitapp.com
 try-snowplow.com
 playstation-cloud.com
@@ -2150,6 +2145,7 @@ js.wpenginepowered.com
 myxclade.com
 api.myxclade.com
 xtooldevice.com
+bkk1.xverstorage.com
 html2site.com
 yolasite.com
 coop
@@ -7558,7 +7554,6 @@ spb.ru
 vladikavkaz.ru
 vladimir.ru
 na4u.ru
-mircloud.ru
 myjino.ru
 *.hosting.myjino.ru
 *.landing.myjino.ru
@@ -7878,7 +7873,6 @@ org.to
 x0.to
 direct.quickconnect.to
 vpnplus.to
-nett.to
 tr
 av.tr
 bbs.tr
@@ -8089,6 +8083,7 @@ nimsite.uk
 no-ip.co.uk
 *.oraclegovcloudapps.uk
 myspreadshop.co.uk
+kk5.uk
 wwxx.uk
 affinitylottery.org.uk
 raffleentry.org.uk
@@ -8708,6 +8703,8 @@ agent37.app
 agilevibes.app
 aiven.app
 aiwebinfra.app
+onakuru.app
+withamp.app
 claude.app
 *.beget.app
 blacktops.app
@@ -8798,6 +8795,7 @@ mysoftr.app
 softr.app
 spawnbase.app
 staticrun.app
+statikcms.app
 *.strw.app
 telebit.app
 typedream.app
@@ -9173,6 +9171,7 @@ clothing
 cloud
 antagonist.cloud
 *.begetcdn.cloud
+codara.cloud
 convex.cloud
 ap-southeast-2.convex.cloud
 ca-central-1.convex.cloud
@@ -9983,6 +9982,7 @@ ginta.page
 heyflow.page
 linkyhost.page
 mymagic.page
+meetsurge.page
 mydoo.page
 nanou.page
 prvcy.page
@@ -9993,6 +9993,7 @@ solidres.page
 statichost.page
 suddn.page
 unrent.page
+tun.unrent.page
 vibekit.page
 pdns.page
 plesk.page
@@ -10346,6 +10347,8 @@ discourse.team
 jelastic.team
 tech
 cleverapps.tech
+layerbase.tech
+app.layerbase.tech
 runable.tech
 technology
 co.technology
