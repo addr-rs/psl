@@ -2126,7 +2126,6 @@ visordeploy.com
 deus-canvas.com
 vivenushop.com
 *.vultrobjects.com
-wafflecell.com
 hotelwithflight.com
 cprapid.com
 pleskns.com
