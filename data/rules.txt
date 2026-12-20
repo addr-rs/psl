@@ -735,6 +735,7 @@ scrapping.cc
 twmail.cc
 pvf.cc
 hidns.cc
+localhost.cc
 csx.cc
 fantasyleague.cc
 ec.cc
@@ -908,6 +909,7 @@ crd.co
 hidns.co
 leadpages.co
 lpages.co
+mazeusercontent.co
 mypi.co
 *.xmit.co
 *.clusters.rdpa.co
@@ -1660,6 +1662,7 @@ cloudflare-ipfs.com
 trycloudflare.com
 co.com
 *.devinapps.com
+cutveysites.com
 builtwithdark.com
 aws.databricksapps.com
 *.azure.databricksapps.com
@@ -8776,14 +8779,17 @@ ngrok-free.app
 *.developer.app
 noop.app
 *.northflank.app
+one9x.app
 pplx.app
 *.upsun.app
+plurabase.app
 puter.app
 pymaia.app
 up.railway.app
 replit.app
 id.replit.app
 retool.app
+rigaway.app
 rocketpreview.app
 nyat.app
 sliplane.app
@@ -8798,6 +8804,7 @@ statikcms.app
 *.strw.app
 telebit.app
 typedream.app
+uk.app
 vercel.app
 vesence.app
 eu.vesence.app
@@ -9099,6 +9106,7 @@ brussels
 build
 frmr.build
 shiptoday.build
+path.build
 v0.build
 windsurf.build
 builders
@@ -9980,6 +9988,7 @@ flypod.page
 ginta.page
 heyflow.page
 linkyhost.page
+liveme.page
 mymagic.page
 meetsurge.page
 mydoo.page
