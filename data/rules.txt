@@ -379,6 +379,7 @@ mmafan.biz
 myftp.biz
 no-ip.biz
 dscloud.biz
+furry.biz
 bj
 africa.bj
 agro.bj
@@ -907,11 +908,11 @@ carrd.co
 crd.co
 *.otap.co
 hidns.co
+preview.xmit.co
 leadpages.co
 lpages.co
 mazeusercontent.co
 mypi.co
-*.xmit.co
 *.clusters.rdpa.co
 *.srvrless.rdpa.co
 firewalledreplit.co
@@ -1928,6 +1929,7 @@ barsycenter.com
 barsyonline.com
 *.lutrausercontent.com
 magicpatternsapp.com
+onmajoriso.com
 modelscape.com
 mwcloudnonprod.com
 polyspace.com
@@ -1940,6 +1942,7 @@ eu.meteorapp.com
 routingthecloud.com
 same-app.com
 same-preview.com
+miovisionusercontent.com
 mydbserver.com
 mochausercontent.com
 hostedpi.com
@@ -2055,6 +2058,7 @@ myoxypages.com
 pgfog.com
 gotpantheon.com
 *.paywhirl.com
+phronsandbox.com
 phronusercontent.com
 forgeblocks.com
 upsunapp.com
@@ -2092,7 +2096,6 @@ x0.com
 *.stg-builder.code.com
 *.001.test.code-builder-stg.platform.salesforce.com
 logoip.com
-scrysec.com
 firewall-gateway.com
 shipstatic.com
 myshopblocks.com
@@ -2178,6 +2181,7 @@ org.cv
 publ.cv
 dev.cv
 store.cv
+co.cv
 cw
 com.cw
 edu.cw
@@ -2885,6 +2889,7 @@ sekd1.beebyteapp.io
 jele.io
 keenetic.io
 kiloapps.io
+kleap.io
 webthings.io
 loginline.io
 barsy.io
@@ -5372,6 +5377,7 @@ net.kg
 org.kg
 us.kg
 xx.kg
+tz.kg
 ae.kg
 fs.kg
 fj.kg
@@ -5871,6 +5877,7 @@ b.ssl.fastly.net
 global.ssl.fastly.net
 fastlylb.net
 map.fastlylb.net
+nl0.net
 keyword-on.net
 live-on.net
 server-on.net
@@ -6014,6 +6021,7 @@ web.core.windows.net
 servicebus.windows.net
 sn.mynetname.net
 routingthecloud.net
+ndjp.net
 bounceme.net
 ddns.net
 eating-organic.net
@@ -7442,6 +7450,7 @@ net.pr
 org.pr
 pro.pr
 prof.pr
+amp.pr
 pro
 aaa.pro
 aca.pro
@@ -8320,6 +8329,9 @@ is-by.us
 land-4-sale.us
 stuff-4-sale.us
 heliohost.us
+srv.us
+gh.srv.us
+gl.srv.us
 phx.enscaled.us
 azure-api.us
 azurewebsites.us
@@ -8353,9 +8365,6 @@ shelton.wa.us
 silverdale.wa.us
 yarrow-point.wa.us
 freeddns.us
-srv.us
-gh.srv.us
-gl.srv.us
 servername.us
 c-om.us
 uy
@@ -8718,6 +8727,7 @@ clerkstage.app
 cloudflare.app
 cloudzyro.app
 wnext.app
+clusterz.app
 codepen.app
 csb.app
 preview.csb.app
@@ -8726,6 +8736,7 @@ convex.app
 corespeed.app
 crbts.app
 ondigitalocean.app
+apps.arraylake.app
 easypanel.app
 encr.app
 frontend.encr.app
@@ -8766,6 +8777,7 @@ luyani.app
 magicpatterns.app
 medusajs.app
 messerli.app
+meticulous-preview.app
 miren.app
 mocha.app
 modelence.app
@@ -8792,6 +8804,7 @@ retool.app
 rigaway.app
 rocketpreview.app
 nyat.app
+simularbox.app
 sliplane.app
 *.snowflake.app
 *.privatelink.snowflake.app
@@ -9389,8 +9402,10 @@ githubpreview.dev
 grebedoc.dev
 botdash.dev
 *.inbrowser.dev
+xmit.dev
 is-a-good.dev
 iserv.dev
+runkeg.dev
 lancert.dev
 smithbox.dev
 apac.smithbox.dev
@@ -9400,6 +9415,7 @@ eu.smithbox.dev
 runcontainers.dev
 *.user.localcert.dev
 loginline.dev
+louped.dev
 barsy.dev
 mediatech.dev
 mocha-sandbox.dev
@@ -9411,7 +9427,6 @@ is-cool.dev
 is-not-a.dev
 localplayer.dev
 pagelemon.dev
-xmit.dev
 platter-app.dev
 reliantlabs.dev
 sites.reliantlabs.dev
@@ -9876,6 +9891,7 @@ mma
 mobile
 moda
 moe
+pride.moe
 moi
 mom
 monash
@@ -9986,9 +10002,12 @@ mybox.page
 draftbit.page
 flypod.page
 ginta.page
+gitmoap.page
 heyflow.page
+hostilo.page
 linkyhost.page
 liveme.page
+louped.page
 mymagic.page
 meetsurge.page
 mydoo.page
@@ -10239,6 +10258,7 @@ preview.site
 fusebase.site
 greybull.site
 heyflow.site
+madethis.site
 jele.site
 jouwweb.site
 kliv.site
@@ -10251,7 +10271,6 @@ notion.site
 omniwe.site
 opensocial.site
 chatgpt.site
-madethis.site
 support.site
 *.platformsh.site
 *.tst.site
@@ -10265,6 +10284,7 @@ waw.scw.site
 skyscribe.site
 sol.site
 srht.site
+onstacks.site
 novecore.site
 cpanel.site
 wpsquared.site
@@ -10291,6 +10311,7 @@ soy
 spa
 space
 manus.space
+merka.space
 deepdynamic.space
 deployagent.space
 myfast.space
