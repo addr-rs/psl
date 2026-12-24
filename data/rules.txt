@@ -1933,6 +1933,7 @@ onmajoriso.com
 modelscape.com
 mwcloudnonprod.com
 polyspace.com
+appmedo.com
 miniserver.com
 atmeta.com
 apps.fbsbx.com
@@ -6046,6 +6047,7 @@ vpndns.net
 cloudycluster.net
 *.hosting.ovh.net
 *.webpaas.ovh.net
+previewship.net
 bg5.net
 rackmaze.net
 myradweb.net
@@ -8524,6 +8526,7 @@ org.ws
 cloud66.ws
 dyndns.ws
 mypets.ws
+poehali.ws
 yt
 int.yt
 org.yt
@@ -9245,6 +9248,7 @@ matlab.cloud
 observablehq.cloud
 vapor.cloud
 *.on-rancher.cloud
+apps.redo.cloud
 fr-par-1.baremetal.scw.cloud
 fr-par-2.baremetal.scw.cloud
 nl-ams-1.baremetal.scw.cloud
@@ -9997,6 +10001,7 @@ blacktops.page
 prod.page
 bonto.page
 codeberg.page
+hosting.agentlab.page
 deuxfleurs.page
 mybox.page
 draftbit.page
