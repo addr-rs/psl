@@ -4349,7 +4349,14 @@ where
     acc += 1 + 3usize;
     match labels.next() {
         Some(label) => match label {
-            [109, 116, 108, 115] => lookup_58_79_1(info, labels, acc),
+            [109, 116, 108, 115] => lookup_58_79_1(
+                Info {
+                    len: acc + 1 + 4usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
             wild => lookup_58_79_0(wild, acc),
         },
         None => info,
@@ -4411,9 +4418,14 @@ where
     acc += 1 + 9usize;
     match labels.next() {
         Some(label) => match label {
-            [112, 114, 105, 118, 97, 116, 101, 108, 105, 110, 107] => {
-                lookup_58_83_1(info, labels, acc)
-            }
+            [112, 114, 105, 118, 97, 116, 101, 108, 105, 110, 107] => lookup_58_83_1(
+                Info {
+                    len: acc + 1 + 11usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
             wild => lookup_58_83_0(wild, acc),
         },
         None => info,
@@ -5075,24 +5087,102 @@ where
     acc += 1 + 1usize;
     match labels.next() {
         Some(label) => match label {
-            [97, 112, 45, 110, 111, 114, 116, 104, 45, 49] => lookup_59_0_0_1_1(info, labels, acc),
-            [97, 112, 45, 115, 111, 117, 116, 104, 45, 49] => lookup_59_0_0_1_2(info, labels, acc),
-            [97, 112, 45, 115, 111, 117, 116, 104, 45, 50] => lookup_59_0_0_1_3(info, labels, acc),
-            [101, 117, 45, 99, 101, 110, 116, 114, 97, 108, 45, 49] => {
-                lookup_59_0_0_1_4(info, labels, acc)
-            }
-            [101, 117, 45, 110, 111, 114, 116, 104, 45, 49] => lookup_59_0_0_1_5(info, labels, acc),
-            [117, 115, 45, 99, 101, 110, 116, 114, 97, 108, 45, 49] => {
-                lookup_59_0_0_1_6(info, labels, acc)
-            }
-            [117, 115, 45, 99, 101, 110, 116, 114, 97, 108, 45, 50] => {
-                lookup_59_0_0_1_7(info, labels, acc)
-            }
-            [117, 115, 45, 101, 97, 115, 116, 45, 49] => lookup_59_0_0_1_8(info, labels, acc),
-            [117, 115, 45, 101, 97, 115, 116, 45, 50] => lookup_59_0_0_1_9(info, labels, acc),
-            [117, 115, 45, 119, 101, 115, 116, 45, 49] => lookup_59_0_0_1_10(info, labels, acc),
-            [117, 115, 45, 119, 101, 115, 116, 45, 50] => lookup_59_0_0_1_11(info, labels, acc),
-            [117, 115, 45, 119, 101, 115, 116, 45, 51] => lookup_59_0_0_1_12(info, labels, acc),
+            [97, 112, 45, 110, 111, 114, 116, 104, 45, 49] => lookup_59_0_0_1_1(
+                Info {
+                    len: acc + 1 + 10usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
+            [97, 112, 45, 115, 111, 117, 116, 104, 45, 49] => lookup_59_0_0_1_2(
+                Info {
+                    len: acc + 1 + 10usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
+            [97, 112, 45, 115, 111, 117, 116, 104, 45, 50] => lookup_59_0_0_1_3(
+                Info {
+                    len: acc + 1 + 10usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
+            [101, 117, 45, 99, 101, 110, 116, 114, 97, 108, 45, 49] => lookup_59_0_0_1_4(
+                Info {
+                    len: acc + 1 + 12usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
+            [101, 117, 45, 110, 111, 114, 116, 104, 45, 49] => lookup_59_0_0_1_5(
+                Info {
+                    len: acc + 1 + 10usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
+            [117, 115, 45, 99, 101, 110, 116, 114, 97, 108, 45, 49] => lookup_59_0_0_1_6(
+                Info {
+                    len: acc + 1 + 12usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
+            [117, 115, 45, 99, 101, 110, 116, 114, 97, 108, 45, 50] => lookup_59_0_0_1_7(
+                Info {
+                    len: acc + 1 + 12usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
+            [117, 115, 45, 101, 97, 115, 116, 45, 49] => lookup_59_0_0_1_8(
+                Info {
+                    len: acc + 1 + 9usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
+            [117, 115, 45, 101, 97, 115, 116, 45, 50] => lookup_59_0_0_1_9(
+                Info {
+                    len: acc + 1 + 9usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
+            [117, 115, 45, 119, 101, 115, 116, 45, 49] => lookup_59_0_0_1_10(
+                Info {
+                    len: acc + 1 + 9usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
+            [117, 115, 45, 119, 101, 115, 116, 45, 50] => lookup_59_0_0_1_11(
+                Info {
+                    len: acc + 1 + 9usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
+            [117, 115, 45, 119, 101, 115, 116, 45, 51] => lookup_59_0_0_1_12(
+                Info {
+                    len: acc + 1 + 9usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
             wild => lookup_59_0_0_1_0(wild, acc),
         },
         None => info,
@@ -5106,7 +5196,14 @@ where
     acc += 1 + 5usize;
     match labels.next() {
         Some(label) => match label {
-            [114] => lookup_59_0_0_1(info, labels, acc),
+            [114] => lookup_59_0_0_1(
+                Info {
+                    len: acc + 1 + 1usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
             wild => lookup_59_0_0_0(wild, acc),
         },
         None => info,
@@ -5670,8 +5767,22 @@ where
     acc += 1 + 9usize;
     match labels.next() {
         Some(label) => match label {
-            [101, 120] => lookup_74_9_1(info, labels, acc),
-            [105, 110] => lookup_74_9_2(info, labels, acc),
+            [101, 120] => lookup_74_9_1(
+                Info {
+                    len: acc + 1 + 2usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
+            [105, 110] => lookup_74_9_2(
+                Info {
+                    len: acc + 1 + 2usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
             wild => lookup_74_9_0(wild, acc),
         },
         None => info,
@@ -14791,7 +14902,14 @@ where
     acc += 1 + 7usize;
     match labels.next() {
         Some(label) => match label {
-            [115, 118, 99] => lookup_220_7_1(info, labels, acc),
+            [115, 118, 99] => lookup_220_7_1(
+                Info {
+                    len: acc + 1 + 3usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
             wild => lookup_220_7_0(wild, acc),
         },
         None => info,
@@ -28118,7 +28236,14 @@ where
     acc += 1 + 12usize;
     match labels.next() {
         Some(label) => match label {
-            [115, 104, 97, 114, 101, 100] => lookup_258_21_1(info, labels, acc),
+            [115, 104, 97, 114, 101, 100] => lookup_258_21_1(
+                Info {
+                    len: acc + 1 + 6usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
             wild => lookup_258_21_0(wild, acc),
         },
         None => info,
@@ -28159,7 +28284,14 @@ where
     acc += 1 + 23usize;
     match labels.next() {
         Some(label) => match label {
-            [115, 104, 97, 114, 101, 100] => lookup_258_22_1(info, labels, acc),
+            [115, 104, 97, 114, 101, 100] => lookup_258_22_1(
+                Info {
+                    len: acc + 1 + 6usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
             wild => lookup_258_22_0(wild, acc),
         },
         None => info,
@@ -28200,7 +28332,14 @@ where
     acc += 1 + 21usize;
     match labels.next() {
         Some(label) => match label {
-            [115, 104, 97, 114, 101, 100] => lookup_258_23_1(info, labels, acc),
+            [115, 104, 97, 114, 101, 100] => lookup_258_23_1(
+                Info {
+                    len: acc + 1 + 6usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
             wild => lookup_258_23_0(wild, acc),
         },
         None => info,
@@ -28732,9 +28871,30 @@ where
     acc += 1 + 12usize;
     match labels.next() {
         Some(label) => match label {
-            [111, 99, 105] => lookup_258_64_1(info, labels, acc),
-            [111, 99, 112] => lookup_258_64_2(info, labels, acc),
-            [111, 99, 115] => lookup_258_64_3(info, labels, acc),
+            [111, 99, 105] => lookup_258_64_1(
+                Info {
+                    len: acc + 1 + 3usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
+            [111, 99, 112] => lookup_258_64_2(
+                Info {
+                    len: acc + 1 + 3usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
+            [111, 99, 115] => lookup_258_64_3(
+                Info {
+                    len: acc + 1 + 3usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
             wild => lookup_258_64_0(wild, acc),
         },
         None => info,
@@ -37400,7 +37560,14 @@ where
     acc += 1 + 6usize;
     match labels.next() {
         Some(label) => match label {
-            [116, 101, 97, 109, 115] => lookup_320_48_1(info, labels, acc),
+            [116, 101, 97, 109, 115] => lookup_320_48_1(
+                Info {
+                    len: acc + 1 + 5usize,
+                    typ: Some(Type::Private),
+                },
+                labels,
+                acc,
+            ),
             wild => lookup_320_48_0(wild, acc),
         },
         None => info,
